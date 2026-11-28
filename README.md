@@ -1,34 +1,23 @@
 # Hi, I'm Carlos
 
-Frontend engineer building **React + TypeScript** products for digital health.
-Based in Brazil, working remotely. Fluent in English and Portuguese.
-**Open to remote roles (LATAM / Brazil).**
+**Software Engineer** · React · TypeScript · Python · PostgreSQL · AI-driven engineering
 
-## What I work on
+I build health products at Kompa Saúde, working across the stack with an AI-driven engineering workflow built on Claude Code. I write the spec, then review and validate every change. Based in Brazil, fluent in English and Portuguese, open to remote roles.
 
-- **Telemedicine platform** (sole frontend author, ~50,000 users): real-time urgent care queue over WebSocket, full video consultation flow, and a video provider abstraction that moved us from Twilio to Jitsi on web and native without rewriting the consultation screen.
-- **Occupational health exam system** (lead developer, 250+ clinics): architecture, business rules, and an AI document extraction service built on one rule: *an empty field beats a wrong field*.
-- **Health integrations:** electronic health records and digital signature with the MEMED and Mevo prescription platforms.
+### What I work on
 
-## Currently building
+- **AI-driven engineering.** A delivery flow for features and bug fixes (spec → plan → implementation → tests → review) using CLAUDE.md, custom commands, skills, subagents and hooks. GitHub automation with issue-to-PR, automated PR review and CI/CD from GitHub Actions to Portainer. Production debugging with Claude Code connected to Grafana logs. ~80% shorter delivery time, 6–7 PRs per week.
+- **Occupational health exam system (250+ clinics).** I'm responsible for it end to end, across the React/Ionic frontend, the Python backend and PostgreSQL. It includes an AI document extraction service (FastAPI, Pydantic, Gemini) built on one rule: *an empty field beats a wrong one*.
+- **White-label telemedicine platform (~50,000 users).** I'm the sole frontend author. I built a real-time urgent care queue over WebSocket, the video consultation flow, and a video provider abstraction that let us move from Twilio to Jitsi without rewriting the consultation screen.
 
-🏦 A mock high-traffic digital bank, built in public.
-Next.js App Router · strict TypeScript · React Query · MSW
+### Stack
 
-## Stack
+**Frontend:** React · TypeScript · Ionic · Capacitor · MUI · ag-grid · Vite  
+**Backend:** Python · FastAPI · Flask · SQLAlchemy · Pydantic · REST · WebSocket  
+**Data & infra:** PostgreSQL · Docker · Portainer · GitHub Actions · Grafana · AWS  
+**AI:** Claude Code · MCP · OpenAI · Gemini  
+**Testing:** Jest · Playwright · pytest
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?logo=socketdotio&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?logo=mui&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?logo=capacitor&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+### Find me
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/carlospsvieira) · [Portfolio](https://carlos-website-beta.vercel.app) · carlepsvieira@gmail.com
+[Portfolio](https://carlos-website-beta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/carlospsvieira) · carlepsvieira@gmail.com
